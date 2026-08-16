@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/index.js" },
+    { "src": "/auth.html", "dest": "/auth.html" },
+    { "src": "/admin.html", "dest": "/admin.html" },
+    { "src": "/cart.html", "dest": "/cart.html" },
+    { "src": "/track.html", "dest": "/track.html" },
+    { "src": "/terms.html", "dest": "/terms.html" },
+    { "src": "/product.html", "dest": "/product.html" },
+    { "src": "/category.html", "dest": "/category.html" },
+    { "src": "/index.html", "dest": "/index.html" },
+    { "src": "/auth", "dest": "/auth.html" },
+    { "src": "/login", "dest": "/auth.html" },
+    { "src": "/register", "dest": "/auth.html" },
+    { "src": "/admin", "dest": "/admin.html" },
+    { "src": "/cart", "dest": "/cart.html" },
+    { "src": "/track", "dest": "/track.html" },
+    { "src": "/terms", "dest": "/terms.html" },
+    { "src": "/product", "dest": "/product.html" },
+    { "src": "/category", "dest": "/category.html" },
+    { "src": "/", "dest": "/index.html" }
+  ]
+}
